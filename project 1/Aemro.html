@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First HTML Website</title>
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <h1>Welcome to My Website</h1>
+    <h2>About HTML</h2>
+    <h3>Learning Web Development</h3>
+
+    <!-- Paragraph -->
+    <p>
+        HTML stands for HyperText Markup Language.
+        It is used to create the structure of web pages.
+    </p>
+
+    <!-- Image -->
+    <h2>My Image</h2>
+    <img src="AM.jpg" alt="My Sample Image" width="200" height="200">
+
+    <!-- Hyperlink -->
+    <h2>Hyperlink</h2>
+    <a href="https://www.google.com">Visit Google</a>
+
+    <!-- Absolute Link -->
+    <h2>Absolute Link</h2>
+    <a href="https://www.youtube.com">Visit YouTube</a>
+
+    <!-- Relative Link -->
+    <h2>Relative Link</h2>
+    <a href="about.html">About Us</a>
+
+    <!-- Ordered List -->
+    <h2>Ordered List</h2>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>PHP</li>
+    </ol>
+
+    <!-- Unordered List -->
+    <h2>Unordered List</h2>
+    <ul>
+        <li>Computer</li>
+        <li>Keyboard</li>
+        <li>Mouse</li>
+        <li>Monitor</li>
+    </ul>
+
+    <!-- Table with Rowspan and Colspan -->
+    <h2>Student Information Table</h2>
+
+    <table border="1">
+
+        <tr>
+            <th colspan="3">Student Information</th>
+        </tr>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Aemro</td>
+            <td rowspan="2">Information Technology</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Abebe</td>
+        </tr>
+
+    </table>
+
+    <!-- Form -->
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <!-- Text Input -->
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name">
+        <br><br>
+
+        <!-- Email Input -->
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+        <br><br>
+
+        <!-- Password Input -->
+        <label>Password:</label>
+        <input type="password" placeholder="Enter your password">
+        <br><br>
+
+        <!-- Number Input -->
+        <label>Age:</label>
+        <input type="number" placeholder="Enter your age">
+        <br><br>
+
+        <!-- Date Input -->
+        <label>Date of Birth:</label>
+        <input type="date">
+        <br><br>
+
+        <!-- Dropdown List -->
+        <label>Department:</label>
+
+        <select>
+            <option value="">Select Department</option>
+            <option>Information Technology</option>
+            <option>Computer Science</option>
+            <option>Software Engineering</option>
+            <option>Information Systems</option>
+        </select>
+
+        <br><br>
+
+        <!-- Gender Radio Buttons -->
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+
+        <br><br>
+
+        <!-- Checkbox -->
+        <label>Skills:</label>
+        <input type="checkbox" name="skill" value="HTML"> HTML
+        <input type="checkbox" name="skill" value="CSS"> CSS
+        <input type="checkbox" name="skill" value="PHP"> PHP
+
+        <br><br>
+
+        <!-- Textarea -->
+        <label>Message:</label>
+        <br>
+        <textarea placeholder="Write your message here"></textarea>
+
+        <br><br>
+
+        <!-- Submit and Reset -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
