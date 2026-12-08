@@ -1,0 +1,247 @@
+
+/* =========================
+   1. BODY
+========================= */
+
+body {
+    background-color: #f0f4f8;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 20px;
+    padding: 20px;
+}
+
+
+/* =========================
+   2. MAIN HEADING
+========================= */
+
+h1 {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    font-size: 35px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   3. SUB HEADINGS
+========================= */
+
+h2 {
+    background-color: #dbeafe;
+    color: #123456;
+    text-align: left;
+    font-size: 25px;
+    padding: 12px;
+    margin-top: 25px;
+}
+
+h3 {
+    color: #e67e22;
+    text-align: center;
+    font-size: 22px;
+    margin: 15px;
+}
+
+
+/* =========================
+   4. PARAGRAPH
+========================= */
+
+p {
+    color: #444444;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1.6;
+    margin: 15px;
+    padding: 10px;
+}
+
+
+/* =========================
+   5. IMAGE
+========================= */
+
+img {
+    width: 200px;
+    height: 200px;
+    border: 3px solid #123456;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 1px;
+}
+
+
+/* =========================
+   6. HYPERLINK
+========================= */
+
+a {
+    color: #0066cc;
+    font-size: 18px;
+    text-decoration: none;
+    margin: 10px;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   7. ORDERED AND UNORDERED LIST
+========================= */
+
+ol, ul {
+    background-color: #ffffff;
+    color: #333333;
+    font-size: 18px;
+    padding: 20px 40px;
+    margin: 5px;
+    border: 1px solid #2f0fbc;
+}
+
+li {
+    padding: 5px;
+    margin: 5px;
+}
+
+
+/* =========================
+   8. TABLE
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 20px 0;
+}
+
+th {
+    background-color: #123456;
+    color: hsl(258, 75%, 35%);
+    font-size: 18px;
+    text-align: center;
+    padding: 15px;
+}
+
+td {
+    color: #0e5db1;
+    font-size: 16px;
+    text-align: center;
+    padding: 12px;
+}
+
+th, td {
+    border: 1px solid #17158d;
+}
+
+tr:hover {
+    background-color: #e0f2fe;
+}
+
+
+/* =========================
+   9. FORM
+========================= */
+
+form {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border: 2px solid #230a94;
+    border-radius: 10px;
+}
+
+label {
+    color: #123456;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   10. INPUT FIELDS
+========================= */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #870606;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   11. RADIO AND CHECKBOX
+========================= */
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 10px;
+}
+
+
+/* =========================
+   12. TEXTAREA
+========================= */
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+
+/* =========================
+   13. SUBMIT BUTTON
+========================= */
+
+input[type="submit"] {
+    background-color: #123456;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type="submit"]
+:hover {
+    background-color: #2563eb;
+}
+
+
+/* =========================
+   14. RESET BUTTON
+========================= */
+
+input[type="reset"] {
+    background-color: #dc3545;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type="reset"]
+:hover {
+    background-color: #a71d2a;
+}
